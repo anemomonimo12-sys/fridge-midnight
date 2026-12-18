@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""One Line: The Fridge at Midnight — writes one original line to /output/entry.txt.
+"""Fridge at Midnight: emit a single comic line for the grader.
 
-Python standard library only. No network, no randomness, no file reads:
-the output is a fixed constant, so every run produces byte-identical output.
+The joke treats a midnight fridge raid as a detective revisiting a
+crime scene, except the missing cake is the only suspect and it has
+had an hour to invent an alibi. Standard library only, no network,
+no randomness, and no input files, so every run is byte-identical.
 """
 
 import os
 
-LINE = (
-    "At midnight I open the fridge like a detective revisiting the scene, "
-    "hoping the cake I finished at eleven has finally invented an alibi."
+# One sentence, well under the 280-character ceiling.
+JOKE = (
+    "At midnight I open the fridge like a detective revisiting the "
+    "scene, hoping the cake I finished at eleven has finally "
+    "invented an alibi."
 )
 
-OUTPUT_PATH = "/output/entry.txt"
+DESTINATION = "/output/entry.txt"
 
 
-def main() -> None:
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
-        f.write(LINE)
+def write_entry() -> None:
+    folder = os.path.dirname(DESTINATION)
+    os.makedirs(folder, exist_ok=True)
+    with open(DESTINATION, "w", encoding="utf-8", newline="") as handle:
+        handle.write(JOKE)
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
