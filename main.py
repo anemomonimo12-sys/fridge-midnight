@@ -9,7 +9,8 @@ no randomness, and no input files, so every run is byte-identical.
 
 import os
 
-# One sentence, well under the 280-character ceiling.
+# One sentence, well under the 280-character ceiling; the hour gap
+# between eating the cake and checking for it carries the punchline.
 JOKE = (
     "At midnight I open the fridge like a detective revisiting the "
     "scene, hoping the cake I finished at eleven has finally "
