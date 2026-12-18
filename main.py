@@ -8,8 +8,8 @@ the output is a fixed constant, so every run produces byte-identical output.
 import os
 
 LINE = (
-    "I open the fridge at midnight like a detective returning to the scene, "
-    "hoping the cake I finished at eleven has finally come up with an alibi."
+    "At midnight I open the fridge like a detective revisiting the scene, "
+    "hoping the cake I finished at eleven has finally invented an alibi."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
